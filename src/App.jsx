@@ -137,12 +137,7 @@ const App = () => {
       {/* Navigation */}
       <nav className={`fixed w-full z-50 transition-all duration-300 ${isScrolled ? 'bg-white/98 backdrop-blur-lg border-b border-gray-100 shadow-sm py-3' : 'bg-transparent py-5'}`}>
         <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
-          <div className="flex items-center gap-2.5">
-            <div className="w-9 h-9 bg-gradient-to-br from-coral-500 to-red-400 rounded-xl flex items-center justify-center shadow-lg shadow-coral-500/20">
-              <span className="text-white font-bold text-sm">F</span>
-            </div>
-            <span className="text-xl font-black tracking-tight">Fab<span className="text-coral-500">Tech</span></span>
-          </div>
+         <img src="/logo.webp" className='h-[6vh]' alt="" />
           
           {/* Desktop Menu */}
           <div className="hidden md:flex items-center gap-1 text-sm font-medium text-gray-600">
@@ -417,22 +412,13 @@ const App = () => {
       <footer className="border-t-2 border-gray-100 py-16 bg-white">
         <div className="max-w-7xl mx-auto px-6">
           <div className="flex flex-col md:flex-row items-center justify-between gap-6">
-            <div className="flex items-center gap-3">
-              <div className="w-10 h-10 bg-gradient-to-br from-coral-500 to-red-400 rounded-xl flex items-center justify-center shadow-lg shadow-coral-500/20">
-                <span className="text-white font-bold">F</span>
-              </div>
-              <div>
-                <span className="text-lg font-black text-gray-900">FabTech</span>
-                <p className="text-xs text-gray-400 font-medium">Vendor-neutral integration</p>
-              </div>
-            </div>
+                     <img src="/logo.webp" className='h-[6vh]' alt="" />
+
             <div className="flex gap-8 text-sm text-gray-500 font-medium">
-              <a href="#" className="hover:text-coral-500 transition-colors">Privacy Policy</a>
-              <a href="#" className="hover:text-coral-500 transition-colors">Terms of Service</a>
-              <a href="#" className="hover:text-coral-500 transition-colors">Contact</a>
+              Plot No 2456-akh.no. 82/, 16, Gf Jain,jain Colony S, Karala, North West Delhi, 110081
             </div>
             <p className="text-gray-400 text-sm">
-              © 2026 FabTech. All rights reserved.
+              © 2026 FAB FIVE TECHNOLOGIES PRIVATE LIMITED. All rights reserved.
             </p>
           </div>
         </div>
